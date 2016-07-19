@@ -1,0 +1,1 @@
+Please see the master project repo at [tleish/redmine_editor_preview_tab](https://github.com/tleish/redmine_editor_preview_tab)
